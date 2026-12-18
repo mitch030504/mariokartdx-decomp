@@ -1,0 +1,35 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Mario Kart Arcade GP DX",
+  "system": "Arcade",
+  "type": "decomp",
+  "project": "Mario Kart Arcade GP DX Decompilation",
+  "status": "in progress",
+  "targets": [
+    "Linux",
+    "Windows"
+  ],
+  "toolchain": [
+    "MSVC 16.00 (original)",
+    "GCC/Clang i686 (syntax checks)"
+  ],
+  "approach": "Static lift of MK_AGP3_FINAL.exe 1.18.16 to C, then manual reconstruction into readable C++ with a 1,141-class type corpus",
+  "maintainers": [
+    {
+      "name": "mitch030504",
+      "link": "https://github.com/mitch030504"
+    }
+  ],
+  "links": [
+    {
+      "label": "Project",
+      "url": "https://github.com/mitch030504/mariokartdx-decomp"
+    }
+  ],
+  "help": [
+    "Reviewing reconstructed functions",
+    "Matching functions against the original executable",
+    "Testing the tree on 32-bit Linux and Windows"
+  ],
+  "notes": "Source reconstruction of Mario Kart Arcade GP DX (Namco System ES3, Win32 x86, v1.18.16). Requires the user's own copy of the game; no game files, executable, assets or ROM data are distributed here. 21,992 of 26,435 planned functions in this snapshot; every translation unit passes the i386 syntax check. Work is in progress: see STATUS.md."
+}
