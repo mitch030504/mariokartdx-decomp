@@ -29,6 +29,10 @@
     {
       "label": "Companion launcher (Arcade GDX)",
       "url": "https://github.com/mitch030504/Arcade-GDX"
+    },
+    {
+      "label": "Upstream recomp",
+      "url": "https://github.com/sp00nznet/mariokartdx-systemes3-recomp"
     }
   ],
   "help": [

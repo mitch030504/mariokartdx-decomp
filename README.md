@@ -93,3 +93,8 @@ headers reconstructed independently by two batches, not a missing file.
 No license has been chosen yet; see `LICENSE-TODO.md`. The reconstructed game
 code is derived from a commercial game and remains the property of its rights
 holders.
+
+## Related projects
+
+- Upstream static recompilation: https://github.com/sp00nznet/mariokartdx-systemes3-recomp
+- Companion launcher (Arcade GDX): https://github.com/mitch030504/Arcade-GDX
