@@ -24,6 +24,10 @@
     {
       "label": "Project",
       "url": "https://github.com/mitch030504/mariokartdx-decomp"
+    },
+    {
+      "label": "Companion launcher (Arcade GDX)",
+      "url": "https://github.com/mitch030504/Arcade-GDX"
     }
   ],
   "help": [
